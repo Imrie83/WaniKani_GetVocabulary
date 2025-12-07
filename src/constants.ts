@@ -1,0 +1,9 @@
+export const POS_GODAN = 'godan verb';
+export const POS_ICHIDAN = 'ichidan verb';
+export const POS_SURU = 'suru verb';
+export const POS_VERBAL_NOUN = 'verbal noun';
+export const POS_ADVERB = 'adverb';
+export const POS_I_ADJ = 'い adjective';
+export const POS_NA_ADJ = 'な adjective';
+export const POS_ADJECTIVE = 'adjective';
+export const POS_VERB = 'verb';
